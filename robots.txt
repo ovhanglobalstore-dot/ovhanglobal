@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ovhanglobal-847.pages.dev/sitemap.xml
